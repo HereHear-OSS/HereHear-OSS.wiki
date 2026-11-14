@@ -29,3 +29,8 @@ Welcome to the HereHear-OSS wiki!
 | [[Troubleshooting]] | 실행이나 위치, 지도, 재생에 문제가 생겼을 때 |
 
 처음이라면 **Getting Started → Development Guide** 순서로 읽고, 막히면 **Troubleshooting**을 확인하세요.
+
+## 협업 채널
+
+- 기술 결정 기록(ADR): 〈docs/adr 폴더 주소〉
+- RFC 토론(Discussions): 〈토론 주소〉
