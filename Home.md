@@ -32,5 +32,6 @@ Welcome to the HereHear-OSS wiki!
 
 ## 협업 채널
 
-- 기술 결정 기록(ADR): 〈docs/adr 폴더 주소〉
-- RFC 토론(Discussions): 〈토론 주소〉
+- 기술 결정 기록(ADR): https://github.com/HereHear-OSS/HereHear-OSS/tree/main/docs/adr
+- 자동화 워크플로우: https://github.com/HereHear-OSS/HereHear-OSS/tree/main/.github/workflows
+- RFC 토론: https://github.com/HereHear-OSS/HereHear-OSS/discussions/20
